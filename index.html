@@ -296,7 +296,7 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
     <button class="burger" id="burger" aria-label="باز و بسته کردن منو" aria-expanded="false" aria-controls="navLinks">☰</button>
     <nav class="nav-links" id="navLinks" aria-label="ناوبری اصلی">
       <a href="#listings" aria-current="page">آگهی‌ها</a>
-      <a href="#mortgageTitle">محاسبه‌گر وام</a>
+      <a href="#mortgage-calculator">محاسبه‌گر وام</a>
       <a href="#agentsTitle">مشاوران</a>
       <a href="#submit-listing">ثبت آگهی</a>
     </nav>
@@ -445,61 +445,6 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
   </div>
 </section>
 
-<!-- ================= MORTGAGE ================= -->
-<section aria-labelledby="mortgageTitle">
-  <div class="container">
-    <div class="mortgage reveal">
-      <div class="kicker" style="color:#7dd3fc">🧮 محاسبه‌گر وام مسکن</div>
-      <h2 id="mortgageTitle">قسط ماهانه‌تان چقدر می‌شود؟</h2>
-      <p>قیمت خانه، پیش‌پرداخت، نرخ سود و مدت بازپرداخت را تغییر دهید؛ قسط ماهانه و مجموع سود به‌صورت زنده محاسبه می‌شود.</p>
-      <div class="m-grid">
-        <div>
-          <div class="m-field">
-            <div class="m-label"><label for="mPrice">قیمت خانه (تومان)</label>
-              <span class="m-val" id="mPriceVal"></span></div>
-            <input type="range" id="mPrice" min="1000000000" max="60000000000" step="100000000" value="8000000000" aria-describedby="mPriceVal">
-            <input type="number" id="mPriceNum" min="0" step="100000000" value="8000000000" aria-label="قیمت خانه به تومان (ورودی عددی)">
-          </div>
-          <div class="m-field">
-            <div class="m-label"><label for="mDown">پیش‌پرداخت (تومان)</label>
-              <span class="m-val" id="mDownVal"></span></div>
-            <input type="range" id="mDown" min="0" max="40000000000" step="100000000" value="3000000000" aria-describedby="mDownVal">
-            <input type="number" id="mDownNum" min="0" step="100000000" value="3000000000" aria-label="پیش‌پرداخت به تومان (ورودی عددی)">
-          </div>
-          <div class="m-field">
-            <div class="m-label"><label for="mRate">نرخ سود سالانه (٪)</label>
-              <span class="m-val" id="mRateVal"></span></div>
-            <input type="range" id="mRate" min="0" max="30" step="0.5" value="18" aria-describedby="mRateVal">
-          </div>
-          <div class="m-field">
-            <div class="m-label"><label for="mYears">مدت بازپرداخت (سال)</label>
-              <span class="m-val" id="mYearsVal"></span></div>
-            <input type="range" id="mYears" min="1" max="30" step="1" value="15" aria-describedby="mYearsVal">
-          </div>
-        </div>
-        <div class="m-result" aria-live="polite">
-          <div class="cap">قسط ماهانه تقریبی</div>
-          <div class="monthly"><span id="mMonthly">—</span> <small>تومان / ماه</small></div>
-          <div class="bar" role="img" aria-label="نسبت اصل وام به سود" id="mBar">
-            <i class="principal" id="barPrincipal" style="width:60%"></i>
-            <i class="interest" id="barInterest" style="width:40%"></i>
-          </div>
-          <div class="bar-legend">
-            <span><i class="dot" style="background:#0b5ed7"></i>اصل وام</span>
-            <span><i class="dot" style="background:#f59e0b"></i>سود وام</span>
-          </div>
-          <div class="m-rows">
-            <div><span>مبلغ وام</span><b id="mLoan">—</b></div>
-            <div><span>مجموع سود پرداختی</span><b id="mInterest">—</b></div>
-            <div><span>مجموع بازپرداخت</span><b id="mTotal">—</b></div>
-            <div><span>تعداد اقساط</span><b id="mCount">—</b></div>
-          </div>
-          <p class="m-note">محاسبه بر مبنای قسط ثابت ماهانه (فرمول آنوئیتی) است؛ شرایط واقعی بانک‌ها متفاوت است.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ================= NEIGHBORHOODS ================= -->
 <section aria-labelledby="hoodTitle">
@@ -559,11 +504,61 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
       </article>
     </div>
 
-    <div class="cta reveal">
-      <h2>خانه‌تان را برای فروش می‌گذارید؟</h2>
-      <p>در کمتر از پنج دقیقه آگهی‌تان را ثبت کنید؛ کارشناسان آشیان‌یار قیمت‌گذاری رایگان و عکاسی حرفه‌ای انجام می‌دهند.</p>
-      <a class="btn btn-white" href="#submit-listing">شروع ثبت آگهی ←</a>
-      <a class="btn" href="#listings" style="border:1.5px solid rgba(255,255,255,.6);color:#fff;margin-inline-start:10px">مشاهده آگهی‌ها</a>
+  </div>
+</section>
+<!-- ================= MORTGAGE ================= -->
+<section id="mortgagePage" class="submit-page" hidden aria-labelledby="mortgageTitle">
+  <div class="container">
+    <div class="mortgage">
+      <a href="#listings" style="color:#7dd3fc;font-weight:700">→ بازگشت به آگهی‌ها</a>
+      <div class="kicker" style="color:#7dd3fc;margin-top:14px">🧮 محاسبه‌گر وام مسکن</div>
+      <h2 id="mortgageTitle">قسط ماهانه‌تان چقدر می‌شود؟</h2>
+      <p>قیمت خانه، پیش‌پرداخت، نرخ سود و مدت بازپرداخت را تغییر دهید؛ قسط ماهانه و مجموع سود به‌صورت زنده محاسبه می‌شود.</p>
+      <div class="m-grid">
+        <div>
+          <div class="m-field">
+            <div class="m-label"><label for="mPrice">قیمت خانه (تومان)</label>
+              <span class="m-val" id="mPriceVal"></span></div>
+            <input type="range" id="mPrice" min="1000000000" max="60000000000" step="100000000" value="8000000000" aria-describedby="mPriceVal">
+            <input type="number" id="mPriceNum" min="0" step="100000000" value="8000000000" aria-label="قیمت خانه به تومان (ورودی عددی)">
+          </div>
+          <div class="m-field">
+            <div class="m-label"><label for="mDown">پیش‌پرداخت (تومان)</label>
+              <span class="m-val" id="mDownVal"></span></div>
+            <input type="range" id="mDown" min="0" max="40000000000" step="100000000" value="3000000000" aria-describedby="mDownVal">
+            <input type="number" id="mDownNum" min="0" step="100000000" value="3000000000" aria-label="پیش‌پرداخت به تومان (ورودی عددی)">
+          </div>
+          <div class="m-field">
+            <div class="m-label"><label for="mRate">نرخ سود سالانه (٪)</label>
+              <span class="m-val" id="mRateVal"></span></div>
+            <input type="range" id="mRate" min="0" max="30" step="0.5" value="18" aria-describedby="mRateVal">
+          </div>
+          <div class="m-field">
+            <div class="m-label"><label for="mYears">مدت بازپرداخت (سال)</label>
+              <span class="m-val" id="mYearsVal"></span></div>
+            <input type="range" id="mYears" min="1" max="30" step="1" value="15" aria-describedby="mYearsVal">
+          </div>
+        </div>
+        <div class="m-result" aria-live="polite">
+          <div class="cap">قسط ماهانه تقریبی</div>
+          <div class="monthly"><span id="mMonthly">—</span> <small>تومان / ماه</small></div>
+          <div class="bar" role="img" aria-label="نسبت اصل وام به سود" id="mBar">
+            <i class="principal" id="barPrincipal" style="width:60%"></i>
+            <i class="interest" id="barInterest" style="width:40%"></i>
+          </div>
+          <div class="bar-legend">
+            <span><i class="dot" style="background:#0b5ed7"></i>اصل وام</span>
+            <span><i class="dot" style="background:#f59e0b"></i>سود وام</span>
+          </div>
+          <div class="m-rows">
+            <div><span>مبلغ وام</span><b id="mLoan">—</b></div>
+            <div><span>مجموع سود پرداختی</span><b id="mInterest">—</b></div>
+            <div><span>مجموع بازپرداخت</span><b id="mTotal">—</b></div>
+            <div><span>تعداد اقساط</span><b id="mCount">—</b></div>
+          </div>
+          <p class="m-note">محاسبه بر مبنای قسط ثابت ماهانه (فرمول آنوئیتی) است؛ شرایط واقعی بانک‌ها متفاوت است.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -618,7 +613,7 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
       <nav aria-label="دسترسی سریع">
         <h4>دسترسی سریع</h4>
         <a href="#listings">آگهی‌ها</a>
-        <a href="#mortgageTitle">محاسبه‌گر وام</a>
+        <a href="#mortgage-calculator">محاسبه‌گر وام</a>
         <a href="#agentsTitle">مشاوران</a>
         <a href="#submit-listing">ثبت آگهی</a>
       </nav>
@@ -1095,11 +1090,12 @@ if(typeof document!=="undefined"){
 
 
   function route(){
-    var submit = location.hash==="#submit-listing";
+    var page = location.hash==="#submit-listing" ? "submitPage"
+      : location.hash==="#mortgage-calculator" ? "mortgagePage" : null;
     document.querySelectorAll("main > *").forEach(function(el){
-      el.hidden = submit ? el.id!=="submitPage" : el.id==="submitPage";
+      el.hidden = page ? el.id!==page : (el.id==="submitPage" || el.id==="mortgagePage");
     });
-    if(submit) window.scrollTo(0,0);
+    if(page) window.scrollTo(0,0);
   }
   window.addEventListener("hashchange", route);
   $("#submitListingForm").addEventListener("submit", function(e){
