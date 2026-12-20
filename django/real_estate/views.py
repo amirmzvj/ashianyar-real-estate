@@ -3,6 +3,7 @@ from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
 
+from .forms import ListingForm
 from .models import Agent, Listing
 
 
@@ -136,3 +137,14 @@ def calculator(request):
             error = str(exc) or "پارامترهای نامعتبر"
     return render(request, "real_estate/calculator.html",
                   {"values": values, "result": result, "error": error})
+
+
+def submit_listing(request):
+    if request.method == "POST":
+        form = ListingForm(request.POST)
+        if form.is_valid():
+            listing = form.save()
+            return redirect(listing.get_absolute_url())
+    else:
+        form = ListingForm()
+    return render(request, "real_estate/submit.html", {"form": form, "favorites": _favorites(request)})

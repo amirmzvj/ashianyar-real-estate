@@ -1,0 +1,12 @@
+{% extends "real_estate/base.html" %}
+{% block estate_title %}ثبت آگهی{% endblock %}
+{% block content %}
+<h1>ثبت آگهی ملک</h1>
+<p>مشخصات ملک را کامل وارد کنید؛ آگهی شما بلافاصله منتشر می‌شود.</p>
+<form method="post" novalidate>
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">ثبت آگهی</button>
+  <a href="{% url 'real_estate:list' %}">بازگشت به آگهی‌ها</a>
+</form>
+{% endblock %}

@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>آشیان‌یار | پلتفرم نمایشی املاک — خرید آپارتمان، ویلا و پنت‌هاوس</title>
-<meta name="description" content="دموی حرفه‌ای پلتفرم املاک آشیان‌یار: جست‌وجو و فیلتر خانه در تبریز، تهران، اصفهان و شیراز، مشاهده جزئیات، علاقه‌مندی‌ها و محاسبه‌گر وام مسکن. برند و آگهی‌ها کاملاً ساختگی و نمایشی‌اند.">
+<title>آشیان‌یار | پلتفرم املاک — خرید آپارتمان، ویلا و پنت‌هاوس</title>
+<meta name="description" content="پلتفرم املاک آشیان‌یار: جست‌وجو و فیلتر خانه در تبریز، تهران، اصفهان و شیراز، مشاهده جزئیات، علاقه‌مندی‌ها و محاسبه‌گر وام مسکن.">
 <meta name="keywords" content="املاک, خرید خانه, آپارتمان, ویلا, پنت‌هاوس, تبریز, تهران, اصفهان, شیراز, وام مسکن, demo">
 <meta name="author" content="Amir Mahdi Zeynali">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fa_IR">
-<meta property="og:title" content="آشیان‌یار — پلتفرم نمایشی املاک">
-<meta property="og:description" content="خانه‌ی بعدی‌تان را با جست‌وجوی هوشمند، فیلتر دقیق و محاسبه‌گر وام پیدا کنید. (دموی ساختگی)">
+<meta property="og:title" content="آشیان‌یار — پلتفرم املاک">
+<meta property="og:description" content="خانه‌ی بعدی‌تان را با جست‌وجوی هوشمند، فیلتر دقیق و محاسبه‌گر وام پیدا کنید.">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0b5ed7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5ed7'/%3E%3Cpath d='M14 34 32 16l18 18v16H38V38H26v12H14z' fill='white'/%3E%3C/svg%3E">
@@ -270,6 +270,15 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
   .foot-grid{grid-template-columns:1fr}
   section{padding-top:56px}
 }
+
+.submit-page{padding:64px 0 80px}
+.submit-card{max-width:860px;margin:0 auto;background:#fff;border:1px solid #dbeafe;border-radius:24px;padding:36px;box-shadow:0 24px 60px rgba(11,94,215,.12)}
+.submit-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.submit-grid .full{grid-column:1/-1}
+.submit-card input,.submit-card select,.submit-card textarea{width:100%;padding:12px 14px;border:1.5px solid #cbd5e1;border-radius:12px;font:inherit;background:#fff}
+.submit-card label{display:block;font-weight:700;margin-bottom:7px}
+.success-box{background:#ecfdf5;border:1px solid #6ee7b7;border-radius:16px;padding:22px;text-align:center}
+@media(max-width:640px){.submit-grid{grid-template-columns:1fr}.submit-card{padding:24px 18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -284,12 +293,12 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
       </span>
       <span>آشیان‌یار<small>پلتفرم هوشمند املاک</small></span>
     </a>
-    <span class="demo-badge" title="برند و همه آگهی‌ها ساختگی‌اند">نسخه نمایشی (Demo)</span>
     <button class="burger" id="burger" aria-label="باز و بسته کردن منو" aria-expanded="false" aria-controls="navLinks">☰</button>
     <nav class="nav-links" id="navLinks" aria-label="ناوبری اصلی">
       <a href="#listings" aria-current="page">آگهی‌ها</a>
       <a href="#mortgageTitle">محاسبه‌گر وام</a>
       <a href="#agentsTitle">مشاوران</a>
+      <a href="#submit-listing">ثبت آگهی</a>
     </nav>
     <button class="fav-btn" id="favToggle" aria-pressed="false" aria-label="نمایش فقط علاقه‌مندی‌ها">
       <span aria-hidden="true">♥</span><span class="fav-label">علاقه‌مندی‌ها</span>
@@ -360,7 +369,7 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
         <div class="kicker">🏙️ آگهی‌های منتخب</div>
         <h2 id="listingsTitle">خانه‌هایی که <span class="accent">ارزش دیدن</span> دارند</h2>
       </div>
-      <p>هر کارت یک آگهی نمایشی است؛ با فیلترها دقیقاً همان چیزی را پیدا کنید که دنبالش هستید و با قلب، گزینه‌های محبوب را نگه دارید.</p>
+      <p>هر کارت یک آگهی است؛ با فیلترها دقیقاً همان چیزی را پیدا کنید که دنبالش هستید و با قلب، گزینه‌های محبوب را نگه دارید.</p>
     </div>
 
     <form class="filters reveal" id="filterForm" aria-label="فیلتر آگهی‌ها">
@@ -485,7 +494,7 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
             <div><span>مجموع بازپرداخت</span><b id="mTotal">—</b></div>
             <div><span>تعداد اقساط</span><b id="mCount">—</b></div>
           </div>
-          <p class="m-note">محاسبه بر مبنای قسط ثابت ماهانه (فرمول آنوئیتی) است و جنبه نمایشی دارد؛ شرایط واقعی بانک‌ها متفاوت است.</p>
+          <p class="m-note">محاسبه بر مبنای قسط ثابت ماهانه (فرمول آنوئیتی) است؛ شرایط واقعی بانک‌ها متفاوت است.</p>
         </div>
       </div>
     </div>
@@ -514,7 +523,7 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
         <div class="kicker">🤝 مشاوران ما</div>
         <h2 id="agentsTitle">با <span class="accent">متخصصان محلی</span> آشنا شوید</h2>
       </div>
-      <p>مشاورانی که کوچه‌پس‌کوچه‌های شهرشان را مثل کف دست می‌شناسند. (شخصیت‌ها ساختگی‌اند)</p>
+      <p>مشاورانی که کوچه‌پس‌کوچه‌های شهرشان را مثل کف دست می‌شناسند.</p>
     </div>
     <div class="agents" id="agentGrid"></div>
   </div>
@@ -553,10 +562,45 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
     <div class="cta reveal">
       <h2>خانه‌تان را برای فروش می‌گذارید؟</h2>
       <p>در کمتر از پنج دقیقه آگهی‌تان را ثبت کنید؛ کارشناسان آشیان‌یار قیمت‌گذاری رایگان و عکاسی حرفه‌ای انجام می‌دهند.</p>
-      <a class="btn btn-white" href="#listings">شروع ثبت آگهی ←</a>
+      <a class="btn btn-white" href="#submit-listing">شروع ثبت آگهی ←</a>
       <a class="btn" href="#listings" style="border:1.5px solid rgba(255,255,255,.6);color:#fff;margin-inline-start:10px">مشاهده آگهی‌ها</a>
     </div>
   </div>
+</section>
+<section id="submitPage" class="submit-page" hidden aria-labelledby="submitTitle">
+  <div class="container"><div class="submit-card">
+    <div id="submitFormWrap">
+      <div class="kicker">🏠 ثبت آگهی ملک</div>
+      <h2 id="submitTitle">آگهی خانه‌تان را ثبت کنید</h2>
+      <p>مشخصات ملک را کامل وارد کنید؛ آگهی شما بلافاصله به فهرست آگهی‌ها اضافه می‌شود.</p>
+      <div class="form-msg" id="submitMsg" role="alert"></div>
+      <form id="submitListingForm" novalidate><div class="submit-grid">
+        <div class="full"><label for="sTitle">عنوان آگهی *</label><input id="sTitle" placeholder="مثلاً آپارتمان سه‌خوابه نورگیر در ولیعصر"></div>
+        <div><label for="sCity">شهر *</label><select id="sCity"><option value="">انتخاب شهر</option><option>تبریز</option><option>تهران</option><option>اصفهان</option><option>شیراز</option></select></div>
+        <div><label for="sNeighborhood">محله *</label><input id="sNeighborhood" placeholder="مثلاً خاوران"></div>
+        <div><label for="sType">نوع ملک *</label><select id="sType"><option value="">انتخاب نوع</option><option>آپارتمان</option><option>ویلا</option><option>پنت‌هاوس</option></select></div>
+        <div><label for="sPrice">قیمت (تومان) *</label><input id="sPrice" type="number" min="1" placeholder="5000000000"></div>
+        <div><label for="sArea">متراژ (متر مربع) *</label><input id="sArea" type="number" min="1" placeholder="120"></div>
+        <div><label for="sRooms">تعداد اتاق *</label><input id="sRooms" type="number" min="0" max="20" placeholder="3"></div>
+        <div><label for="sBaths">حمام</label><input id="sBaths" type="number" min="0" max="10" value="1"></div>
+        <div><label for="sYear">سال ساخت</label><input id="sYear" type="number" min="1300" max="1410" value="1403"></div>
+        <div><label for="sPhone">شماره موبایل *</label><input id="sPhone" type="tel" dir="ltr" style="text-align:left" placeholder="09123456789"></div>
+        <div class="full"><label for="sDesc">توضیحات *</label><textarea id="sDesc" rows="4" placeholder="امکانات، نور، دسترسی و شرایط فروش را بنویسید…"></textarea></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+        <button class="btn btn-primary" type="submit">ثبت آگهی</button>
+        <a class="btn" href="#listings">بازگشت به آگهی‌ها</a>
+      </div></form>
+    </div>
+    <div id="submitSuccess" class="success-box" hidden>
+      <h2>✅ آگهی شما ثبت شد</h2><p id="successText"></p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-primary" type="button" id="viewNewListing">مشاهده آگهی</button>
+        <a class="btn" href="#listings">بازگشت به آگهی‌ها</a>
+        <button class="btn" type="button" id="submitAnother">ثبت آگهی دیگر</button>
+      </div>
+    </div>
+  </div></div>
 </section>
 </main>
 
@@ -569,13 +613,14 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
           <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 64 64"><path d="M10 34 32 13l22 21v19H40V39H24v14H10z" fill="#fff"/></svg></span>
           <span>آشیان‌یار<small style="color:#8fb3e0">پلتفرم هوشمند املاک</small></span>
         </a>
-        <p>آشیان‌یار یک برند کاملاً ساختگی و این صفحه یک دموی طراحی و توسعه فرانت‌اند است؛ هیچ آگهی، قیمت یا معامله واقعی در آن وجود ندارد.</p>
+        <p>آشیان‌یار؛ خرید و فروش آپارتمان، ویلا و پنت‌هاوس در تبریز، تهران، اصفهان و شیراز با قیمت شفاف و مشاوران محلی.</p>
       </div>
       <nav aria-label="دسترسی سریع">
         <h4>دسترسی سریع</h4>
         <a href="#listings">آگهی‌ها</a>
         <a href="#mortgageTitle">محاسبه‌گر وام</a>
         <a href="#agentsTitle">مشاوران</a>
+        <a href="#submit-listing">ثبت آگهی</a>
       </nav>
       <nav aria-label="شهرها">
         <h4>شهرها</h4>
@@ -585,15 +630,15 @@ footer a:hover{color:#fff;transform:translateX(-3px)}
         <a href="#listings" data-city-link="شیراز">املاک شیراز</a>
       </nav>
       <div>
-        <h4>تماس (نمایشی)</h4>
+        <h4>تماس</h4>
         <a href="tel:+984100000000" dir="ltr" style="text-align:right">041 - 0000 0000</a>
         <a href="mailto:hello@example.com">hello@example.com</a>
-        <p style="font-size:.9rem">تبریز، خیابان ولیعصر، برج آشیان‌یار (آدرس ساختگی)</p>
+        <p style="font-size:.9rem">تبریز، خیابان ولیعصر، برج آشیان‌یار</p>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© ۱۴۰۵ آشیان‌یار — دموی نمایشی؛ تمامی آگهی‌ها ساختگی‌اند.</span>
-      <span>Demo by Amir Mahdi Zeynali ·
+      <span>© ۱۴۰۵ آشیان‌یار — تمامی حقوق محفوظ است.</span>
+      <span>ساخته‌شده توسط Amir Mahdi Zeynali ·
         <a href="https://github.com/amirmzvj" target="_blank" rel="noopener noreferrer">GitHub</a> ·
         <a href="https://www.linkedin.com/in/amir-mahdi-zeynali" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </span>
@@ -681,6 +726,22 @@ function validateTourForm(name, phone, dateStr, todayStr){
   return errors;
 }
 
+
+function validateListingForm(d){
+  d=d||{}; var errors=[];
+  if(!d.title || d.title.trim().length<8) errors.push("عنوان آگهی را کامل‌تر وارد کنید (حداقل ۸ حرف).");
+  if(!d.city) errors.push("شهر را انتخاب کنید.");
+  if(!d.neighborhood || !d.neighborhood.trim()) errors.push("محله را وارد کنید.");
+  if(!d.type) errors.push("نوع ملک را انتخاب کنید.");
+  if(!(Number(d.price)>0)) errors.push("قیمت معتبر وارد کنید.");
+  if(!(Number(d.area)>0)) errors.push("متراژ معتبر وارد کنید.");
+  if(d.rooms==="" || d.rooms===null || d.rooms===undefined || !(Number(d.rooms)>=0)) errors.push("تعداد اتاق را وارد کنید.");
+  var p=normalizeDigits(d.phone).replace(/[\s-]/g,"");
+  if(!/^09\d{9}$/.test(p)) errors.push("شماره موبایل معتبر وارد کنید (مثل ۰۹۱۲۳۴۵۶۷۸۹).");
+  if(!d.description || d.description.trim().length<20) errors.push("توضیحات را کامل‌تر بنویسید (حداقل ۲۰ حرف).");
+  return errors;
+}
+
 /* ================= Data (all fictional) ================= */
 var AGENTS = [
   {id:1,name:"نگار رضایی",role:"متخصص تبریز و خاوران",city:"تبریز",initial:"ن",color:"linear-gradient(135deg,#38bdf8,#0b5ed7)",deals:214,rating:"۴٫۹",bio:"۹ سال تجربه در بازار تبریز؛ متخصص آپارتمان‌های نوساز ولیعصر و خاوران."},
@@ -744,7 +805,7 @@ function buildingSVG(item, w, h, uid){
 
 if(typeof module!=="undefined" && module.exports){
   module.exports = {calculateMortgage:calculateMortgage, filterListings:filterListings,
-    formatShort:formatShort, validateTourForm:validateTourForm, LISTINGS:LISTINGS};
+    formatShort:formatShort, validateTourForm:validateTourForm, validateListingForm:validateListingForm, LISTINGS:LISTINGS};
 }
 
 /* ================= Browser app ================= */
@@ -752,7 +813,9 @@ if(typeof document!=="undefined"){
   var $ = function(s){ return document.querySelector(s); };
   var favorites = new Set();
   try{ (JSON.parse(localStorage.getItem("ashian-favs")||"[]")).forEach(function(id){ favorites.add(id); }); }catch(e){}
-  var favoritesOnly = false, lastFocus = null;
+  var favoritesOnly = false, lastFocus = null, newListingId = null;
+  function esc(v){ return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  try{ (JSON.parse(localStorage.getItem("ashian-user-listings")||"[]")).forEach(function(x){ if(x&&x.id) LISTINGS.unshift(x); }); }catch(e){}
 
   function saveFavs(){ try{ localStorage.setItem("ashian-favs", JSON.stringify(Array.from(favorites))); }catch(e){} }
   function agentById(id){ return AGENTS.filter(function(a){return a.id===id;})[0]; }
@@ -795,8 +858,8 @@ if(typeof document!=="undefined"){
         +'aria-label="'+(fav?"حذف از علاقه‌مندی‌ها: ":"افزودن به علاقه‌مندی‌ها: ")+x.title+'">'
         +'<svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>'
         +'<div class="price-tag">'+formatShort(x.price)+'</div></div>'
-        +'<div class="card-body"><h3>'+x.title+'</h3>'
-        +'<div class="loc">📍 '+x.city+'، '+x.neighborhood+' · '+x.floor+' · ساخت '+toFa(x.year)+'</div>'
+        +'<div class="card-body"><h3>'+esc(x.title)+'</h3>'
+        +'<div class="loc">📍 '+esc(x.city)+'، '+esc(x.neighborhood)+' · '+esc(x.floor)+' · ساخت '+toFa(x.year)+'</div>'
         +'<div class="specs"><span class="spec">📐 '+toFa(x.area)+' متر</span>'
         +'<span class="spec">🛏️ '+toFa(x.rooms)+' اتاق</span>'
         +'<span class="spec">🛁 '+toFa(x.baths)+' حمام</span></div>'
@@ -887,7 +950,7 @@ if(typeof document!=="undefined"){
       + '<div class="badges">'+badgeHTML(x.badge)+'<span class="badge type">'+x.type+'</span></div>';
     var today = new Date().toISOString().slice(0,10);
     $("#modalBody").innerHTML =
-      '<h2 id="modalTitle">'+x.title+'</h2>'
+      '<h2 id="modalTitle">'+esc(x.title)+'</h2>'
       +'<div class="loc">📍 '+x.city+'، محله '+x.neighborhood+' · '+x.floor+' · سال ساخت '+toFa(x.year)+'</div>'
       +'<div class="modal-price">'+formatToman(x.price)+' <small>(' + formatShort(x.price) + ')</small></div>'
       +'<div class="specs"><span class="spec">📐 '+toFa(x.area)+' مترمربع</span>'
@@ -896,8 +959,8 @@ if(typeof document!=="undefined"){
       +'<span class="spec">💰 هر متر '+formatShort(Math.round(x.price/x.area))+'</span></div>'
       +'<div class="modal-cols"><div>'
       +'<h3>امکانات و ویژگی‌ها</h3><ul class="feat-list">'
-      + x.features.map(function(f){return "<li>"+f+"</li>";}).join("") + '</ul>'
-      +'<p class="desc">'+x.desc+'</p></div>'
+      + x.features.map(function(f){return "<li>"+esc(f)+"</li>";}).join("") + '</ul>'
+      +'<p class="desc">'+esc(x.desc)+'</p></div>'
       +'<div><div class="agent-box"><span class="avatar" style="background:'+a.color+'">'+a.initial+'</span>'
       +'<div><b>'+a.name+'</b><span>'+a.role+' · ⭐ '+a.rating+' · '+toFa(a.deals)+' معامله</span></div></div>'
       +'<form class="tour-form" id="tourForm" novalidate>'
@@ -928,7 +991,7 @@ if(typeof document!=="undefined"){
         return;
       }
       msg.className="form-msg ok";
-      msg.textContent = "✅ درخواست بازدید شما برای «"+x.title+"» ثبت شد؛ "+a.name+" به‌زودی با شما تماس می‌گیرد. (دمو — داده‌ای ارسال نشد)";
+      msg.textContent = "✅ درخواست بازدید شما برای «"+x.title+"» ثبت شد؛ "+a.name+" به‌زودی با شما تماس می‌گیرد.";
       toast("✅ درخواست بازدید ثبت شد");
       this.querySelectorAll("input,textarea").forEach(function(i){ i.value=""; });
     });
@@ -1030,6 +1093,43 @@ if(typeof document!=="undefined"){
     this.setAttribute("aria-expanded", String(open));
   });
 
+
+  function route(){
+    var submit = location.hash==="#submit-listing";
+    document.querySelectorAll("main > *").forEach(function(el){
+      el.hidden = submit ? el.id!=="submitPage" : el.id==="submitPage";
+    });
+    if(submit) window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange", route);
+  $("#submitListingForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var d={title:$("#sTitle").value,city:$("#sCity").value,neighborhood:$("#sNeighborhood").value,
+      type:$("#sType").value,price:Number($("#sPrice").value),area:Number($("#sArea").value),
+      rooms:$("#sRooms").value===""?"":Number($("#sRooms").value),phone:$("#sPhone").value,
+      description:$("#sDesc").value};
+    var errors=validateListingForm(d), msg=$("#submitMsg");
+    if(errors.length){ msg.className="form-msg err"; msg.innerHTML=errors.map(function(er){return "⚠️ "+er;}).join("<br>"); return; }
+    msg.className="form-msg"; msg.textContent="";
+    var item={id:Date.now(),title:d.title.trim(),city:d.city,neighborhood:d.neighborhood.trim(),type:d.type,
+      price:d.price,area:d.area,rooms:d.rooms,baths:Number($("#sBaths").value)||1,floor:"—",
+      year:Number($("#sYear").value)||1403,badge:"new",score:100,agent:1,
+      palette:["#0b5ed7","#38bdf8","#fde68a"],features:["تماس: "+normalizeDigits(d.phone)],desc:d.description.trim()};
+    LISTINGS.unshift(item); newListingId=item.id;
+    try{ var saved=JSON.parse(localStorage.getItem("ashian-user-listings")||"[]"); saved.unshift(item);
+      localStorage.setItem("ashian-user-listings",JSON.stringify(saved)); }catch(err){}
+    resetAll();
+    $("#submitFormWrap").hidden=true; $("#submitSuccess").hidden=false;
+    $("#successText").textContent="آگهی «"+item.title+"» به فهرست آگهی‌ها اضافه شد.";
+    toast("✅ آگهی ثبت شد");
+  });
+  $("#viewNewListing").addEventListener("click", function(){
+    location.hash="#listings"; setTimeout(function(){ if(newListingId) openModal(newListingId); },50);
+  });
+  $("#submitAnother").addEventListener("click", function(){
+    $("#submitListingForm").reset(); $("#submitSuccess").hidden=true; $("#submitFormWrap").hidden=false;
+  });
+  route();
   render();
   updateMortgage();
 }

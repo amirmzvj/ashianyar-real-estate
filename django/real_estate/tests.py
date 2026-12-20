@@ -91,3 +91,27 @@ class MortgageTests(TestCase):
         })
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.context["result"]["monthly_payment"], 100_000)
+
+
+class SubmitListingTests(TestCase):
+    def test_submit_page_and_create(self):
+        url = reverse("real_estate:submit")
+        self.assertEqual(self.client.get(url).status_code, 200)
+        response = self.client.post(url, {
+            "title": "آپارتمان نوساز در خاوران", "city": "تبریز", "neighborhood": "خاوران",
+            "type": "apartment", "price": 5_000_000_000, "area": 120, "rooms": 3,
+            "baths": 2, "year": 1403, "phone": "09123456789",
+            "description": "واحدی نورگیر با پارکینگ و انباری و دسترسی عالی به مراکز خرید.",
+        })
+        listing = Listing.objects.get(title="آپارتمان نوساز در خاوران")
+        self.assertRedirects(response, listing.get_absolute_url())
+
+    def test_submit_invalid_phone(self):
+        response = self.client.post(reverse("real_estate:submit"), {
+            "title": "آپارتمان نوساز در خاوران", "city": "تبریز", "neighborhood": "خاوران",
+            "type": "apartment", "price": 5_000_000_000, "area": 120, "rooms": 3,
+            "baths": 2, "year": 1403, "phone": "123",
+            "description": "واحدی نورگیر با پارکینگ و انباری و دسترسی عالی به مراکز خرید.",
+        })
+        self.assertEqual(response.status_code, 200)
+        self.assertFalse(Listing.objects.filter(title="آپارتمان نوساز در خاوران").exists())
